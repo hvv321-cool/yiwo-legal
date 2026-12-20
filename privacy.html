@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>「衣窝」隐私政策</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --sub: #475569;
+      --muted: #64748b;
+      --line: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 800;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+    h2 {
+      margin: 22px 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: var(--sub);
+      margin: 0 0 8px;
+    }
+    ul {
+      margin: 6px 0 12px;
+      padding-left: 20px;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>「衣窝」隐私政策</h1>
+    <div class="meta">更新日期：2026年12月20日 · 生效日期：2026年12月20日</div>
+
+    <h2>一、核心原则：本地优先存储</h2>
+    <p>「衣窝」尊重并保护您的个人隐私。您在应用中录入的房间、柜箱布局、衣物照片、抠图素材、搭配方案及 AI 试穿效果图默认仅存储在您的本机应用沙盒中，我们不会主动将这些个人照片或衣柜明细上传至云端服务器保存。</p>
+
+    <h2>二、联网功能与信息处理说明</h2>
+    <ul>
+      <li><strong>天气与穿搭参考</strong>：当您开启定位或手动选择城市时，应用仅使用您的单次定位或所选城市名向天气服务换取当日气温与天气状况，服务端采用粗粒度区域共享缓存，不留存您的精准位置轨迹。</li>
+      <li><strong>轻 AI 穿搭推荐与点评</strong>：仅发送脱敏后的衣物文字标签（如品类、颜色、季节、场景）及当日天气摘要用于生成穿搭建议，不发送您的衣物原图或人像照。</li>
+      <li><strong>AI 试穿（第三方模型服务）</strong>：仅在您主动点击「AI 试穿」并确认同意后，应用会将您选定的试穿人像照与衣物图通过加密通道发送至第三方 AI 模型服务（火山方舟）进行图像合成。代理服务端仅做请求转发与短时异步结果中转（完成后立即清理），不留存您的原始照片，也不用于模型训练。</li>
+    </ul>
+
+    <h2>三、匿名基础终端与功能频次统计</h2>
+    <p>为保障服务稳定、防止接口滥用、排查兼容性问题及优化功能体验，您在调用联网功能时，应用会在请求中附带以下最小必要匿名信息：</p>
+    <ul>
+      <li>匿名随机设备标识（本机沙盒生成的随机字符串，卸载即重置，不采集 IDFA 或硬件序列号，不用于跨应用追踪）；</li>
+      <li>设备机型、操作系统版本与 App 版本号；</li>
+      <li>粗粒度城市名称（不含经纬度坐标）及基础功能调用频次。</li>
+    </ul>
+    <p>上述信息不关联您的真实身份，亦不会向第三方出售或共享。</p>
+
+    <h2>四、系统权限申请说明</h2>
+    <ul>
+      <li><strong>相机与相册权限</strong>：仅在您主动拍摄衣物、导入衣柜照片、选择试穿人像或保存海报到相册时按需申请；</li>
+      <li><strong>定位权限</strong>：仅在您主动使用「定位当前城市」获取天气时按需申请，您也可随时改为手动搜索城市。</li>
+    </ul>
+    <p>上述权限均可随时在 iOS「设置」中关闭，不影响本地收纳核心功能使用。</p>
+
+    <h2>五、数据管理、备份与删除</h2>
+    <p>您可随时在「设置」中导出或恢复本地备份 ZIP 包（请妥善保管导出的备份文件），也可随时删除单件衣物、人像照、试穿历史或清空全部本地数据。卸载本应用后，本机沙盒内全部数据将被系统彻底清除。</p>
+
+    <h2>六、联系我们</h2>
+    <p>如您对本隐私政策有任何疑问、意见或建议，可通过 App Store 开发者联系方式与我们取得联系。</p>
+  </main>
+</body>
+</html>
