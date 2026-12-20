@@ -12,6 +12,7 @@
       --sub: #475569;
       --muted: #64748b;
       --line: #e2e8f0;
+      --link: #1e5aa8;
     }
     * { box-sizing: border-box; }
     body {
@@ -34,7 +35,7 @@
     h1 {
       margin: 0 0 6px;
       font-size: 22px;
-      font-weight: 800;
+      font-weight: 700;
     }
     .meta {
       font-size: 13px;
@@ -54,6 +55,20 @@
     ul {
       margin: 6px 0 12px;
       padding-left: 20px;
+    }
+    .foot {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .foot a {
+      color: var(--link);
+      text-decoration: none;
+    }
+    .foot a:hover {
+      text-decoration: underline;
     }
   </style>
 </head>
@@ -93,6 +108,10 @@
 
     <h2>六、联系我们</h2>
     <p>如您对本隐私政策有任何疑问、意见或建议，可通过 App Store 开发者联系方式与我们取得联系。</p>
+
+    <div class="foot">
+      相关文档：<a href="./terms.html">「衣窝」用户服务协议</a>
+    </div>
   </main>
 </body>
 </html>
